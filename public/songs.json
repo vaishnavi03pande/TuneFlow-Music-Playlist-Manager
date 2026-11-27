@@ -1,0 +1,73 @@
+
+[
+  {
+    "id": 1,
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "genre": "Pop",
+    "duration": 263
+  },
+  {
+    "id": 2,
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "genre": "Pop",
+    "duration": 200
+  },
+  {
+    "id": 3,
+    "title": "Kesariya",
+    "artist": "Arijit Singh",
+    "genre": "Romance",
+    "duration": 268
+  },
+  {
+    "id": 4,
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "genre": "Pop",
+    "duration": 234
+  },
+  {
+    "id": 5,
+    "title": "Tum Hi Ho",
+    "artist": "Arijit Singh",
+    "genre": "Romance",
+    "duration": 262
+  },
+  {
+    "id": 6,
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "genre": "Rock",
+    "duration": 204
+  },
+  {
+    "id": 7,
+    "title": "Apna Bana Le",
+    "artist": "Arijit Singh",
+    "genre": "Romance",
+    "duration": 261
+  },
+  {
+    "id": 8,
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "genre": "Pop",
+    "duration": 203
+  },
+  {
+    "id": 9,
+    "title": "Night Changes",
+    "artist": "One Direction",
+    "genre": "Pop",
+    "duration": 226
+  },
+  {
+    "id": 10,
+    "title": "Heeriye",
+    "artist": "Jasleen Royal",
+    "genre": "Romance",
+    "duration": 194
+  }
+]
